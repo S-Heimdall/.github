@@ -2,4 +2,4 @@ blank_issues_enabled: true
 contact_links:
   - name: Jira Board
     url: https://skala-heimdall.atlassian.net/jira/software/projects/HEIM/boards/1/backlog
-    about: Use Jira for sprint planning and task tracking.
+    about: Sprint planning and task tracking are managed in Jira.

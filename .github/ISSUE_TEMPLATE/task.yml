@@ -1,0 +1,51 @@
+name: "🛠 Task"
+description: "구현 작업"
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **이슈 제목 규칙:** `[TASK] 한 줄 요약`
+        - 예: `[TASK] QueryIntent validator 구현`
+
+  - type: textarea
+    id: desc
+    attributes:
+      label: 배경 / 설명
+      description: 무엇을, 왜 하는지 한두 줄로 작성한다.
+      placeholder: 예) Agent가 만든 조회 계획을 바로 실행하지 않도록 source/scope/time/budget 검증이 필요하다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 범위
+      description: 이번 이슈에서 포함할 작업을 적는다.
+      placeholder: |
+        - QueryIntent 필드 정의
+        - 허용 source 검증
+        - namespace scope 검증
+    validations:
+      required: true
+
+  - type: textarea
+    id: ac
+    attributes:
+      label: 완료 기준 (AC)
+      description: 체크박스 1~5개로 작성한다.
+      placeholder: |
+        - [ ] 기능 동작 확인
+        - [ ] 테스트 작성
+        - [ ] 관련 Jira 키를 PR에 연결
+    validations:
+      required: true
+
+  - type: input
+    id: jira
+    attributes:
+      label: 관련 Jira
+      placeholder: HEIM-00
+    validations:
+      required: false

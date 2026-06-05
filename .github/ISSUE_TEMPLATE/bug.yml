@@ -1,0 +1,45 @@
+name: "🐛 Bug"
+description: "버그 제보/수정"
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **이슈 제목 규칙:** `[BUG] 한 줄 요약`
+        - 예: `[BUG] EvidencePack 생성 시 missing_evidence가 저장되지 않음`
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 현상
+      description: 어떤 문제가 발생했나요?
+      placeholder: 예) EvidencePack Node 실행 후 snapshot_id는 생성되지만 missing_evidence가 비어 있다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: 재현 방법 (선택)
+      placeholder: |
+        1) ...
+        2) ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대 결과 (선택)
+      placeholder: 예) 핵심 evidence가 부족하면 missing_evidence에 reason이 저장되어야 한다.
+    validations:
+      required: false
+
+  - type: input
+    id: jira
+    attributes:
+      label: 관련 Jira (선택)
+      placeholder: HEIM-00
+    validations:
+      required: false
